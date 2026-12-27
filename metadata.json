@@ -1,0 +1,6 @@
+{
+  "name": "La Triassa — Exclusive Mountain Sanctuary",
+  "description": "An exclusive off-grid nature sanctuary in Les Guilleries, Girona, with live reservation calendar, local provisions, and interactive price elasticity testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
